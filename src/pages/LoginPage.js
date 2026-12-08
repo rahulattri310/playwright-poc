@@ -16,6 +16,10 @@ class LoginPage {
     await this.password.fill(password);
     await this.submit.click();
   }
+
+  errorMessage(text) {
+    return this.page.getByText(text);
+  }
 }
 
 module.exports = { LoginPage };

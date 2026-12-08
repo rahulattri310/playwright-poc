@@ -39,7 +39,7 @@ for (const c of loginCases) {
     await login.login(c.email, c.password);
 
     for (const message of c.messages) {
-      await expect(page.getByText(message)).toBeVisible();
+    await expect(login.errorMessage(message)).toBeVisible();
     }
     await expect(page).not.toHaveURL(/\/account/);
   });
