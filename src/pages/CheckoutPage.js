@@ -34,6 +34,10 @@ class CheckoutPage {
     await expect(this.proceedButton).toBeEnabled();
     await this.proceedButton.click();
   }
+    async fillBillingPartial(address) {
+    await this.postalCode.fill(address.postal_code);
+    await this.street.fill(address.street);
+  }
 
   async payCashOnDelivery() {
     await this.paymentMethod.selectOption('cash-on-delivery');
