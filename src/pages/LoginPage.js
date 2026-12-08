@@ -4,6 +4,7 @@ class LoginPage {
     this.email = page.getByTestId('email');
     this.password = page.getByTestId('password');
     this.submit = page.getByTestId('login-submit');
+    this.error = page.getByTestId('login-error');
   }
 
   async goto() {
